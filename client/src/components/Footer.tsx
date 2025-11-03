@@ -2,9 +2,10 @@ import { Phone, Mail, MapPin, Instagram, Facebook } from 'lucide-react';
 
 interface FooterProps {
   onOpenContact: () => void;
+  appLogo?: string;
 }
 
-export default function Footer({ onOpenContact }: FooterProps) {
+export default function Footer({ onOpenContact, appLogo }: FooterProps) {
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
     if (element) {
@@ -18,9 +19,13 @@ export default function Footer({ onOpenContact }: FooterProps) {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Logo e Descrição */}
           <div>
-            <h3 className="logo-text text-3xl mb-4">
-              ABC<span className="text-accent-orange">Film</span>
-            </h3>
+            {appLogo ? (
+              <img src={appLogo} alt="ABC Film" className="h-16 md:h-20 object-contain mb-4" />
+            ) : (
+              <h3 className="logo-text text-3xl mb-4">
+                ABC<span className="text-accent-orange">Film</span>
+              </h3>
+            )}
             <p className="text-gray-300 text-sm leading-relaxed">
               Mais de 25 anos de experiência em películas arquitetônicas, decorativas e de segurança. 
               Qualidade e satisfação garantidas.

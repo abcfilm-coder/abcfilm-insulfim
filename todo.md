@@ -39,3 +39,9 @@
 - [x] Seção de Perguntas Frequentes (FAQ) com accordion
 - [x] Efeitos de transição ao rolar a página
 - [x] Carrossel de depoimentos de clientes
+
+## Melhorias Solicitadas
+- [x] Mudar fundo do site para escuro
+- [x] Adicionar logo da ABC Film
+- [x] Melhorar formulário com mensagem de sucesso
+- [x] Integrar redirecionamento WhatsApp após envio
