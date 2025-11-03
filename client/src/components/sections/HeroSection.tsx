@@ -1,70 +1,121 @@
-import React from 'react';
-import { Star, Plus, Crown, Award } from 'lucide-react';
-import { Highlighter } from '@/components/magicui/highlighter';
+import { ArrowRight, Shield, Award, Users } from 'lucide-react';
+import { Button } from '@/components/ui/button';
 
-const HeroSection = () => {
-  const scrollToContact = () => {
-    const element = document.getElementById('contact');
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
+interface HeroSectionProps {
+  onOpenContact: () => void;
+}
 
+export default function HeroSection({ onOpenContact }: HeroSectionProps) {
   return (
-    <section id="home" className="min-h-screen bg-primary-dark relative overflow-hidden flex items-center">
+    <section id="home" className="relative min-h-screen flex items-center pt-20 overflow-hidden">
+      {/* Background Gradient */}
+      <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-white to-orange-50 -z-10"></div>
+      
       {/* Decorative Elements */}
-      <div className="absolute inset-0 pointer-events-none">
-        <Star className="absolute top-20 left-10 text-accent-yellow w-6 h-6 animate-pulse" />
-        <Plus className="absolute top-32 right-20 text-accent-green w-8 h-8 animate-bounce" />
-        <Star className="absolute bottom-40 left-20 text-accent-purple w-5 h-5 animate-pulse" />
-        <Plus className="absolute bottom-20 right-10 text-accent-orange w-6 h-6 animate-bounce" />
-        <Crown className="absolute top-40 left-1/4 text-accent-red w-7 h-7 animate-pulse" />
-        <Award className="absolute bottom-60 right-1/4 text-accent-blue w-6 h-6 animate-bounce" />
-      </div>
+      <div className="absolute top-20 right-10 w-72 h-72 bg-accent-orange/10 rounded-full blur-3xl -z-5"></div>
+      <div className="absolute bottom-20 left-10 w-96 h-96 bg-primary-dark/5 rounded-full blur-3xl -z-5"></div>
 
-      <div className="container mx-auto px-4 lg:px-8 relative z-10">
-        <div className="text-center max-w-6xl mx-auto">
-          {/* Badge */}
-          <div className="inline-flex items-center space-x-2 text-[#dad5f2] py-4 rounded-full">
-            <span className="text-md font-semibold">Freelance Marketing Expert</span>
+      <div className="container mx-auto px-4 py-20">
+        <div className="grid lg:grid-cols-2 gap-12 items-center">
+          {/* Left Content */}
+          <div className="space-y-8 fade-in-left">
+            <div className="inline-block">
+              <span className="section-subtitle bg-accent-orange/10 text-accent-orange px-4 py-2 rounded-full">
+                Mais de 25 anos de experiência
+              </span>
+            </div>
+
+            <h1 className="hero-title text-primary-dark leading-tight">
+              Transforme Seus Ambientes com{' '}
+              <span className="gradient-text">Películas de Alta Performance</span>
+            </h1>
+
+            <p className="text-lg text-gray-600 leading-relaxed max-w-xl">
+              Especialistas em películas arquitetônicas, decorativas e de segurança. 
+              Proteja, economize e valorize seus espaços com soluções inovadoras e garantia de fábrica.
+            </p>
+
+            <div className="flex flex-col sm:flex-row gap-4">
+              <Button
+                onClick={onOpenContact}
+                size="lg"
+                className="btn-primary text-lg px-8 py-6"
+              >
+                Solicitar Orçamento Grátis
+                <ArrowRight className="ml-2 w-5 h-5" />
+              </Button>
+              <Button
+                onClick={() => {
+                  const element = document.getElementById('servicos');
+                  element?.scrollIntoView({ behavior: 'smooth' });
+                }}
+                size="lg"
+                variant="outline"
+                className="text-lg px-8 py-6 border-2 border-primary-dark text-primary-dark hover:bg-primary-dark hover:text-white"
+              >
+                Conheça Nossos Serviços
+              </Button>
+            </div>
+
+            {/* Stats */}
+            <div className="grid grid-cols-3 gap-6 pt-8">
+              <div className="text-center">
+                <div className="flex items-center justify-center w-12 h-12 bg-accent-orange/10 rounded-full mx-auto mb-2">
+                  <Award className="w-6 h-6 text-accent-orange" />
+                </div>
+                <div className="text-3xl font-bold text-primary-dark">+154</div>
+                <div className="text-sm text-gray-600">Projetos</div>
+              </div>
+              <div className="text-center">
+                <div className="flex items-center justify-center w-12 h-12 bg-accent-orange/10 rounded-full mx-auto mb-2">
+                  <Users className="w-6 h-6 text-accent-orange" />
+                </div>
+                <div className="text-3xl font-bold text-primary-dark">99%</div>
+                <div className="text-sm text-gray-600">Satisfação</div>
+              </div>
+              <div className="text-center">
+                <div className="flex items-center justify-center w-12 h-12 bg-accent-orange/10 rounded-full mx-auto mb-2">
+                  <Shield className="w-6 h-6 text-accent-orange" />
+                </div>
+                <div className="text-3xl font-bold text-primary-dark">25+</div>
+                <div className="text-sm text-gray-600">Anos</div>
+              </div>
+            </div>
           </div>
 
-          {/* Main Title */}
-          <h1 className="hero-title text-white mb-8 leading-tight">
-            <span className="block">MARKETING</span>
-            <span className="block">
-              <span className="text-accent-purple">STRATEGIES THAT</span>{' '}
-              <span className="text-accent-orange">DRIVE</span>
-            </span>
-            <span className="block text-white"><Highlighter action="underline" color='var(--accent-orange)'>REAL </Highlighter> RESULTS</span>
-          </h1>
+          {/* Right Image */}
+          <div className="relative fade-in-right">
+            <div className="relative rounded-3xl overflow-hidden shadow-2xl">
+              <img
+                src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&h=600&fit=crop"
+                alt="Escritório moderno com películas"
+                className="w-full h-[600px] object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-primary-dark/50 to-transparent"></div>
+              
+              {/* Floating Card */}
+              <div className="absolute bottom-8 left-8 right-8 bg-white/95 backdrop-blur-sm rounded-2xl p-6 shadow-xl">
+                <div className="flex items-center justify-between">
+                  <div>
+                    <p className="text-sm text-gray-600 mb-1">Economia de Energia</p>
+                    <p className="text-3xl font-bold text-accent-orange">Até 80%</p>
+                  </div>
+                  <div className="w-16 h-16 bg-accent-orange/10 rounded-full flex items-center justify-center">
+                    <Shield className="w-8 h-8 text-accent-orange" />
+                  </div>
+                </div>
+              </div>
+            </div>
 
-          {/* Description */}
-          <p className="text-gray-300 text-lg md:text-xl max-w-3xl mx-auto mb-12 leading-relaxed">
-            Hi, I'm Alex Martinez, a freelance marketing specialist helping businesses grow through data-driven strategies and creative campaigns that convert.
-          </p>
-
-          {/* CTA Button */}
-          <button 
-            onClick={scrollToContact}
-            className="btn-primary text-lg px-8 py-4"
-          >
-            LET'S WORK TOGETHER →
-          </button>
-        </div>
-      </div>
-
-      {/* Bottom decorative elements */}
-      <div className="absolute bottom-0 left-0 right-0">
-        <div className="flex justify-center space-x-4 pb-8">
-          <div className="w-3 h-3 bg-accent-green rounded-full"></div>
-          <div className="w-3 h-3 bg-accent-purple rounded-full"></div>
-          <div className="w-3 h-3 bg-accent-orange rounded-full"></div>
+            {/* Decorative Badge */}
+            <div className="absolute -top-6 -right-6 bg-accent-orange text-white rounded-full w-32 h-32 flex flex-col items-center justify-center shadow-xl rotate-12 hover:rotate-0 transition-transform">
+              <span className="text-3xl font-bold">25+</span>
+              <span className="text-xs">Anos de</span>
+              <span className="text-xs font-bold">Experiência</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
   );
-};
-
-export default HeroSection;
-
+}

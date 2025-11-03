@@ -1,0 +1,36 @@
+# TODO - ABC Film Website
+
+## Design System
+- [x] Configurar paleta de cores (azul profundo + laranja vibrante)
+- [x] Adicionar fontes Google (Montserrat + Inter)
+- [x] Configurar tema e variáveis CSS
+
+## Estrutura e Navegação
+- [x] Header com navegação responsiva
+- [x] Menu mobile hamburger
+- [x] Hero section impactante com CTA
+- [x] Footer com informações de contato
+
+## Seções de Conteúdo
+- [x] Seção "Sobre a ABC Film"
+- [x] Seção de números/estatísticas (+154 projetos, 99% satisfação)
+- [x] Seção de serviços (Arquitetônicas, Decorativas, Segurança)
+- [x] Seção de benefícios e diferenciais
+- [ ] Seção de localização com mapa
+
+## Galeria e Blog
+- [x] Galeria de projetos (antes/depois)
+- [x] Seção de blog/artigos
+- [x] Sistema de filtros para galeria
+
+## Formulários e Integrações
+- [x] Formulário popup (nome, email, telefone, cidade, informações do projeto)
+- [x] Integração com webhook do Make
+- [x] Botão WhatsApp flutuante com popup de formulário
+- [x] CTAs espalhados pelo site abrindo popup
+
+## Otimizações
+- [x] Responsividade mobile-first
+- [x] Animações e transições suaves
+- [x] SEO básico (meta tags)
+- [x] Performance e carregamento rápido

@@ -1,47 +1,45 @@
+import { useState } from 'react';
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { ThemeProvider } from "./contexts/ThemeContext";
-import ErrorBoundary from "./components/ErrorBoundary";
-
-// Layout Components
-import Header from './components/layout/Header';
-import Footer from './components/layout/Footer';
-
-// Section Components
+import Header from './components/Header';
+import Footer from './components/Footer';
+import WhatsAppButton from './components/WhatsAppButton';
+import ContactModal from './components/ContactModal';
 import HeroSection from './components/sections/HeroSection';
-import StatsSection from './components/sections/StatsSection';
+import AboutSection from './components/sections/AboutSection';
 import ServicesSection from './components/sections/ServicesSection';
-import ProcessSection from './components/sections/ProcessSection';
-import ProjectsSection from './components/sections/ProjectsSection';
-import TestimonialsSection from './components/sections/TestimonialsSection';
-import FAQSection from './components/sections/FAQSection';
-import CTASection from './components/sections/CTASection';
+import GallerySection from './components/sections/GallerySection';
+import BlogSection from './components/sections/BlogSection';
 
 function App() {
+  const [isContactModalOpen, setIsContactModalOpen] = useState(false);
+
+  const openContactModal = () => setIsContactModalOpen(true);
+  const closeContactModal = () => setIsContactModalOpen(false);
+
   return (
-    <ErrorBoundary>
-      <ThemeProvider defaultTheme="dark">
-        <TooltipProvider>
-          <Toaster />
-          <div className="App dark-theme min-h-screen">
-            <Header />
-            <main className="overflow-x-hidden">
-              <HeroSection />
-              <StatsSection />
-              <ServicesSection />
-              <ProcessSection />
-              <ProjectsSection />
-              <TestimonialsSection />
-              <FAQSection />
-              <CTASection />
-            </main>
-            <Footer />
-          </div>
-        </TooltipProvider>
-      </ThemeProvider>
-    </ErrorBoundary>
+    <ThemeProvider defaultTheme="light">
+      <TooltipProvider>
+        <Toaster />
+        <div className="min-h-screen flex flex-col">
+          <Header onOpenContact={openContactModal} />
+          
+          <main className="flex-1">
+            <HeroSection onOpenContact={openContactModal} />
+            <AboutSection />
+            <ServicesSection onOpenContact={openContactModal} />
+            <GallerySection onOpenContact={openContactModal} />
+            <BlogSection />
+          </main>
+
+          <Footer onOpenContact={openContactModal} />
+          <WhatsAppButton onClick={openContactModal} />
+          <ContactModal isOpen={isContactModalOpen} onClose={closeContactModal} />
+        </div>
+      </TooltipProvider>
+    </ThemeProvider>
   );
 }
 
 export default App;
-
