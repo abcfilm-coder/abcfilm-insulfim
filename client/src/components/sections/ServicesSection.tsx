@@ -70,15 +70,15 @@ export default function ServicesSection({ onOpenContact }: ServicesSectionProps)
   ];
 
   return (
-    <section id="servicos" className="py-20 bg-gradient-to-b from-gray-50 to-white">
+    <section id="servicos" className="py-20 bg-primary-dark">
       <div className="container mx-auto px-4">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <span className="section-subtitle text-accent-orange">Nossos Serviços</span>
-          <h2 className="section-title text-primary-dark mt-4 mb-6">
+          <h2 className="section-title text-white mt-4 mb-6">
             Soluções Completas em Películas
           </h2>
-          <p className="text-lg text-gray-600">
+          <p className="text-lg text-gray-300">
             Oferecemos as melhores soluções em películas para proteção, economia e design. 
             Produtos de qualidade superior com garantia de fábrica.
           </p>
@@ -90,18 +90,18 @@ export default function ServicesSection({ onOpenContact }: ServicesSectionProps)
             <AnimatedSection key={index} animation="fade-up" delay={index * 100}>
             <div
               key={index}
-              className="service-card bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl border border-gray-100"
+              className="service-card bg-primary-dark/50 rounded-2xl p-8 shadow-lg hover:shadow-2xl border border-white/10"
             >
               <div className={`w-16 h-16 bg-gradient-to-br ${service.color} rounded-2xl flex items-center justify-center mb-6`}>
                 <service.icon className="w-8 h-8 text-white" />
               </div>
 
-              <h3 className="card-title text-primary-dark mb-4">{service.title}</h3>
-              <p className="text-gray-600 mb-6 leading-relaxed">{service.description}</p>
+              <h3 className="card-title text-white mb-4">{service.title}</h3>
+              <p className="text-gray-300 mb-6 leading-relaxed">{service.description}</p>
 
               <ul className="space-y-3 mb-6">
                 {service.features.map((feature, idx) => (
-                  <li key={idx} className="flex items-start gap-2 text-sm text-gray-700">
+                  <li key={idx} className="flex items-start gap-2 text-sm text-gray-300">
                     <div className="w-5 h-5 bg-accent-orange/10 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
                       <div className="w-2 h-2 bg-accent-orange rounded-full"></div>
                     </div>
@@ -113,7 +113,7 @@ export default function ServicesSection({ onOpenContact }: ServicesSectionProps)
               <Button
                 onClick={onOpenContact}
                 variant="outline"
-                className="w-full border-2 border-primary-dark text-primary-dark hover:bg-primary-dark hover:text-white"
+                className="w-full border-2 border-accent-orange text-accent-orange hover:bg-accent-orange hover:text-white"
               >
                 Solicitar Orçamento
               </Button>

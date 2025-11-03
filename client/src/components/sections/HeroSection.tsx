@@ -9,7 +9,7 @@ export default function HeroSection({ onOpenContact }: HeroSectionProps) {
   return (
     <section id="home" className="relative min-h-screen flex items-center pt-20 overflow-hidden">
       {/* Background Gradient */}
-      <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-white to-orange-50 -z-10"></div>
+      <div className="absolute inset-0 bg-gradient-to-br from-primary-dark via-primary-dark to-primary-dark -z-10"></div>
       
       {/* Decorative Elements */}
       <div className="absolute top-20 right-10 w-72 h-72 bg-accent-orange/10 rounded-full blur-3xl -z-5"></div>
@@ -30,7 +30,7 @@ export default function HeroSection({ onOpenContact }: HeroSectionProps) {
               <span className="gradient-text">Películas de Alta Performance</span>
             </h1>
 
-            <p className="text-lg text-gray-600 leading-relaxed max-w-xl">
+            <p className="text-lg text-gray-300 leading-relaxed max-w-xl">
               Especialistas em películas arquitetônicas, decorativas e de segurança. 
               Proteja, economize e valorize seus espaços com soluções inovadoras e garantia de fábrica.
             </p>
@@ -49,11 +49,11 @@ export default function HeroSection({ onOpenContact }: HeroSectionProps) {
                   const element = document.getElementById('servicos');
                   element?.scrollIntoView({ behavior: 'smooth' });
                 }}
-                size="lg"
                 variant="outline"
-                className="text-lg px-8 py-6 border-2 border-primary-dark text-primary-dark hover:bg-primary-dark hover:text-white"
+                size="lg"
+                className="text-lg px-8 py-6 border-accent-orange text-accent-orange hover:bg-accent-orange/10"
               >
-                Conheça Nossos Serviços
+                Conhecer Serviços
               </Button>
             </div>
 
@@ -63,22 +63,22 @@ export default function HeroSection({ onOpenContact }: HeroSectionProps) {
                 <div className="flex items-center justify-center w-12 h-12 bg-accent-orange/10 rounded-full mx-auto mb-2">
                   <Award className="w-6 h-6 text-accent-orange" />
                 </div>
-                <div className="text-3xl font-bold text-primary-dark">+154</div>
-                <div className="text-sm text-gray-600">Projetos</div>
+                <div className="text-3xl font-bold text-white">+154</div>
+                <div className="text-sm text-gray-300">Projetos</div>
               </div>
               <div className="text-center">
                 <div className="flex items-center justify-center w-12 h-12 bg-accent-orange/10 rounded-full mx-auto mb-2">
                   <Users className="w-6 h-6 text-accent-orange" />
                 </div>
-                <div className="text-3xl font-bold text-primary-dark">99%</div>
-                <div className="text-sm text-gray-600">Satisfação</div>
+                <div className="text-3xl font-bold text-white">99%</div>
+                <div className="text-sm text-gray-300">Satisfação</div>
               </div>
               <div className="text-center">
                 <div className="flex items-center justify-center w-12 h-12 bg-accent-orange/10 rounded-full mx-auto mb-2">
                   <Shield className="w-6 h-6 text-accent-orange" />
                 </div>
-                <div className="text-3xl font-bold text-primary-dark">25+</div>
-                <div className="text-sm text-gray-600">Anos</div>
+                <div className="text-3xl font-bold text-white">25+</div>
+                <div className="text-sm text-gray-300">Anos</div>
               </div>
             </div>
           </div>
@@ -94,10 +94,10 @@ export default function HeroSection({ onOpenContact }: HeroSectionProps) {
               <div className="absolute inset-0 bg-gradient-to-t from-primary-dark/50 to-transparent"></div>
               
               {/* Floating Card */}
-              <div className="absolute bottom-8 left-8 right-8 bg-white/95 backdrop-blur-sm rounded-2xl p-6 shadow-xl">
+              <div className="absolute bottom-8 left-8 right-8 bg-primary-dark/95 backdrop-blur-sm rounded-2xl p-6 shadow-xl border border-accent-orange/30">
                 <div className="flex items-center justify-between">
                   <div>
-                    <p className="text-sm text-gray-600 mb-1">Economia de Energia</p>
+                    <p className="text-sm text-gray-300 mb-1">Economia de Energia</p>
                     <p className="text-3xl font-bold text-accent-orange">Até 80%</p>
                   </div>
                   <div className="w-16 h-16 bg-accent-orange/10 rounded-full flex items-center justify-center">

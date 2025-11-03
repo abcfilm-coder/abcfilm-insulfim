@@ -51,3 +51,10 @@
 - [x] Remover seção Blog
 - [x] Reorganizar Galeria para seção de serviços realizados
 - [x] Adicionar Mapa Interativo com localização
+
+## Correções de Contraste
+- [x] Corrigir textos brancos em fundos brancos/claros
+- [x] Revisar todos os títulos para contraste adequado
+- [x] Verificar botões e links
+- [x] Revisar itens do menu
+- [x] Adicionar galeria de fotos dos serviços (antes/depois)
