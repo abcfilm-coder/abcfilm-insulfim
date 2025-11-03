@@ -12,9 +12,10 @@ import HeroSection from './components/sections/HeroSection';
 import AboutSection from './components/sections/AboutSection';
 import ServicesSection from './components/sections/ServicesSection';
 import GallerySection from './components/sections/GallerySection';
-import BlogSection from './components/sections/BlogSection';
+
 import TestimonialsSection from './components/sections/TestimonialsSection';
 import FAQSection from './components/sections/FAQSection';
+import MapSection from './components/sections/MapSection';
 
 function App() {
   const [isContactModalOpen, setIsContactModalOpen] = useState(false);
@@ -38,10 +39,10 @@ function App() {
             <HeroSection onOpenContact={openContactModal} />
             <AboutSection />
             <ServicesSection onOpenContact={openContactModal} />
-            <GallerySection onOpenContact={openContactModal} />
             <TestimonialsSection />
             <FAQSection />
-            <BlogSection />
+            <GallerySection onOpenContact={openContactModal} />
+            <MapSection />
           </main>
 
           <Footer onOpenContact={openContactModal} appLogo={APP_LOGO} />

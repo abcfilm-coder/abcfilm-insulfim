@@ -66,15 +66,15 @@ export default function GallerySection({ onOpenContact }: GallerySectionProps) {
     : projects.filter(project => project.category === activeFilter);
 
   return (
-    <section id="galeria" className="py-20 bg-white">
+    <section id="galeria" className="py-20 bg-primary-dark">
       <div className="container mx-auto px-4">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
           <span className="section-subtitle text-accent-orange">Galeria</span>
-          <h2 className="section-title text-primary-dark mt-4 mb-6">
-            Projetos Realizados
+          <h2 className="section-title text-white mt-4 mb-6">
+            Serviços Realizados
           </h2>
-          <p className="text-lg text-gray-600">
+          <p className="text-lg text-gray-300">
             Confira alguns dos nossos trabalhos e veja a qualidade que entregamos em cada projeto.
           </p>
         </div>
@@ -124,11 +124,11 @@ export default function GallerySection({ onOpenContact }: GallerySectionProps) {
         </div>
 
         {/* CTA */}
-        <div className="text-center bg-gradient-to-r from-blue-50 to-orange-50 rounded-2xl p-12">
-          <h3 className="text-2xl md:text-3xl font-bold text-primary-dark mb-4">
+        <div className="text-center bg-gradient-to-r from-primary-dark/50 to-accent-orange/10 rounded-2xl p-12 border border-white/10">
+          <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">
             Quer Ver Seu Projeto Aqui?
           </h3>
-          <p className="text-gray-700 mb-8 max-w-2xl mx-auto">
+          <p className="text-gray-300 mb-8 max-w-2xl mx-auto">
             Transforme seus ambientes com nossas películas de alta qualidade. 
             Solicite um orçamento gratuito e sem compromisso.
           </p>

@@ -45,3 +45,9 @@
 - [x] Adicionar logo da ABC Film
 - [x] Melhorar formulário com mensagem de sucesso
 - [x] Integrar redirecionamento WhatsApp após envio
+
+## Ajustes Finais Solicitados
+- [x] Verificar contraste de textos brancos em fundos claros
+- [x] Remover seção Blog
+- [x] Reorganizar Galeria para seção de serviços realizados
+- [x] Adicionar Mapa Interativo com localização
