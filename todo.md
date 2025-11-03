@@ -34,3 +34,8 @@
 - [x] Animações e transições suaves
 - [x] SEO básico (meta tags)
 - [x] Performance e carregamento rápido
+
+## Novas Funcionalidades Solicitadas
+- [x] Seção de Perguntas Frequentes (FAQ) com accordion
+- [x] Efeitos de transição ao rolar a página
+- [x] Carrossel de depoimentos de clientes

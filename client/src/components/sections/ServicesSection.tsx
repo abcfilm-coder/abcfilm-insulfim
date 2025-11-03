@@ -1,5 +1,6 @@
 import { Building2, Palette, Shield, Sparkles, Sun, Lock } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import AnimatedSection from '@/components/AnimatedSection';
 
 interface ServicesSectionProps {
   onOpenContact: () => void;
@@ -86,6 +87,7 @@ export default function ServicesSection({ onOpenContact }: ServicesSectionProps)
         {/* Services Grid */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-20">
           {services.map((service, index) => (
+            <AnimatedSection key={index} animation="fade-up" delay={index * 100}>
             <div
               key={index}
               className="service-card bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl border border-gray-100"
@@ -116,6 +118,7 @@ export default function ServicesSection({ onOpenContact }: ServicesSectionProps)
                 Solicitar Orçamento
               </Button>
             </div>
+            </AnimatedSection>
           ))}
         </div>
 

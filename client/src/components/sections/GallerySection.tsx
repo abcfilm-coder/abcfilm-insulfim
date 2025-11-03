@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
+import AnimatedSection from '@/components/AnimatedSection';
 
 interface GallerySectionProps {
   onOpenContact: () => void;
@@ -97,7 +98,8 @@ export default function GallerySection({ onOpenContact }: GallerySectionProps) {
 
         {/* Gallery Grid */}
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
-          {filteredProjects.map(project => (
+          {filteredProjects.map((project, index) => (
+            <AnimatedSection key={project.id} animation="scale" delay={index * 100}>
             <div
               key={project.id}
               className="group relative rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 cursor-pointer"
@@ -117,6 +119,7 @@ export default function GallerySection({ onOpenContact }: GallerySectionProps) {
                 </div>
               </div>
             </div>
+            </AnimatedSection>
           ))}
         </div>
 

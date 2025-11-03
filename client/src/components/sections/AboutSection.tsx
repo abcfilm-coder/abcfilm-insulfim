@@ -1,4 +1,5 @@
 import { CheckCircle2, Target, Users, Award } from 'lucide-react';
+import AnimatedSection from '@/components/AnimatedSection';
 
 export default function AboutSection() {
   return (
@@ -6,6 +7,7 @@ export default function AboutSection() {
       <div className="container mx-auto px-4">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Left - Image */}
+          <AnimatedSection animation="fade-right">
           <div className="relative">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl">
               <img
@@ -29,8 +31,10 @@ export default function AboutSection() {
               </div>
             </div>
           </div>
+          </AnimatedSection>
 
           {/* Right - Content */}
+          <AnimatedSection animation="fade-left" delay={200}>
           <div className="space-y-6">
             <div>
               <span className="section-subtitle text-accent-orange">Sobre Nós</span>
@@ -112,6 +116,7 @@ export default function AboutSection() {
               </div>
             </div>
           </div>
+          </AnimatedSection>
         </div>
       </div>
     </section>
