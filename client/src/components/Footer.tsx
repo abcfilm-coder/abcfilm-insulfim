@@ -68,14 +68,7 @@ export default function Footer({ onOpenContact, appLogo }: FooterProps) {
                   Galeria
                 </button>
               </li>
-              <li>
-                <button
-                  onClick={() => scrollToSection('blog')}
-                  className="text-gray-300 hover:text-accent-orange transition-colors text-sm"
-                >
-                  Blog
-                </button>
-              </li>
+
             </ul>
           </div>
 

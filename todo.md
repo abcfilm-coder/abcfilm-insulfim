@@ -66,3 +66,8 @@
 - [x] Ajustar espaçamento telefone/email no topo
 - [x] Incluir logo ABC Film com tamanho proporcional
 - [x] Equalizar logo para fundo escuro
+
+## Últimos Ajustes Finais
+- [x] Botão WhatsApp com ícone oficial
+- [x] Alternar cores entre seções (azul escuro e preto)
+- [x] Remover Blog do menu do footer

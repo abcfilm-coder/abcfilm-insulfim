@@ -9,7 +9,7 @@ export default function HeroSection({ onOpenContact }: HeroSectionProps) {
   return (
     <section id="home" className="relative min-h-screen flex items-center pt-20 overflow-hidden">
       {/* Background Gradient */}
-      <div className="absolute inset-0 bg-gradient-to-br from-primary-dark via-primary-dark to-primary-dark -z-10"></div>
+      <div className="absolute inset-0 bg-gradient-to-br from-blue-950 via-blue-900 to-blue-950 -z-10"></div>
       
       {/* Decorative Elements */}
       <div className="absolute top-20 right-10 w-72 h-72 bg-accent-orange/10 rounded-full blur-3xl -z-5"></div>

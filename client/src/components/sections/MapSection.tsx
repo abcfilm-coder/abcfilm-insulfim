@@ -3,7 +3,7 @@ import AnimatedSection from '@/components/AnimatedSection';
 
 export default function MapSection() {
   return (
-    <section id="localizacao" className="py-20 bg-primary-dark">
+    <section id="localizacao" className="py-20 bg-blue-950">
       <div className="container mx-auto px-4">
         <AnimatedSection animation="fade-up">
         {/* Header */}

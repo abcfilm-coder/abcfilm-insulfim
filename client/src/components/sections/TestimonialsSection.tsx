@@ -80,7 +80,7 @@ export default function TestimonialsSection() {
   };
 
   return (
-    <section id="depoimentos" className="py-20 bg-primary-dark text-white relative overflow-hidden">
+    <section id="depoimentos" className="py-20 bg-black text-white relative overflow-hidden">
       {/* Background Decorations */}
       <div className="absolute top-20 left-10 w-64 h-64 bg-accent-orange/5 rounded-full blur-3xl"></div>
       <div className="absolute bottom-20 right-10 w-80 h-80 bg-accent-orange/5 rounded-full blur-3xl"></div>

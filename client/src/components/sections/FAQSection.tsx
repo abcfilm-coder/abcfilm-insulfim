@@ -43,7 +43,7 @@ export default function FAQSection() {
   ];
 
   return (
-    <section id="faq" className="py-20 bg-primary-dark">
+    <section id="faq" className="py-20 bg-blue-950">
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto">
           {/* Header */}

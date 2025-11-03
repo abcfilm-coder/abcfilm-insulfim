@@ -66,7 +66,7 @@ export default function GallerySection({ onOpenContact }: GallerySectionProps) {
     : projects.filter(project => project.category === activeFilter);
 
   return (
-    <section id="galeria" className="py-20 bg-primary-dark">
+    <section id="galeria" className="py-20 bg-black">
       <div className="container mx-auto px-4">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
@@ -88,7 +88,7 @@ export default function GallerySection({ onOpenContact }: GallerySectionProps) {
               className={`px-6 py-3 rounded-full font-medium transition-all ${
                 activeFilter === filter.id
                   ? 'bg-accent-orange text-white shadow-lg'
-                  : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+                  : 'bg-white/10 text-white hover:bg-white/20 border border-white/20'
               }`}
             >
               {filter.label}

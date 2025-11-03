@@ -3,7 +3,7 @@ import AnimatedSection from '@/components/AnimatedSection';
 
 export default function AboutSection() {
   return (
-    <section id="sobre" className="py-20 bg-primary-dark">
+    <section id="sobre" className="py-20 bg-black">
       <div className="container mx-auto px-4">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Left - Image */}
@@ -19,7 +19,7 @@ export default function AboutSection() {
             </div>
 
             {/* Floating Stats */}
-            <div className="absolute -bottom-8 -right-8 bg-primary-dark rounded-2xl p-6 shadow-xl max-w-xs border border-accent-orange/30">
+            <div className="absolute -bottom-8 -right-8 bg-black rounded-2xl p-6 shadow-xl max-w-xs border border-accent-orange/30">
               <div className="flex items-center gap-4">
                 <div className="w-16 h-16 bg-accent-orange/10 rounded-full flex items-center justify-center">
                   <Award className="w-8 h-8 text-accent-orange" />

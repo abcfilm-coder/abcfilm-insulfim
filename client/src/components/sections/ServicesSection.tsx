@@ -70,7 +70,7 @@ export default function ServicesSection({ onOpenContact }: ServicesSectionProps)
   ];
 
   return (
-    <section id="servicos" className="py-20 bg-primary-dark">
+    <section id="servicos" className="py-20 bg-blue-950">
       <div className="container mx-auto px-4">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
@@ -90,7 +90,7 @@ export default function ServicesSection({ onOpenContact }: ServicesSectionProps)
             <AnimatedSection key={index} animation="fade-up" delay={index * 100}>
             <div
               key={index}
-              className="service-card bg-primary-dark/50 rounded-2xl p-8 shadow-lg hover:shadow-2xl border border-white/10"
+              className="service-card bg-blue-950/50 rounded-2xl p-8 shadow-lg hover:shadow-2xl border border-white/10"
             >
               <div className={`w-16 h-16 bg-gradient-to-br ${service.color} rounded-2xl flex items-center justify-center mb-6`}>
                 <service.icon className="w-8 h-8 text-white" />
