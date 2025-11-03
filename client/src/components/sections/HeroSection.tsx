@@ -25,9 +25,9 @@ export default function HeroSection({ onOpenContact }: HeroSectionProps) {
               </span>
             </div>
 
-            <h1 className="hero-title text-primary-dark leading-tight">
+            <h1 className="hero-title text-white leading-tight">
               Transforme Seus Ambientes com{' '}
-              <span className="gradient-text">Películas de Alta Performance</span>
+              <span className="text-accent-orange">Películas</span> de Alta Performance
             </h1>
 
             <p className="text-lg text-gray-300 leading-relaxed max-w-xl">

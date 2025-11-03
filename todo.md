@@ -58,3 +58,11 @@
 - [x] Verificar botões e links
 - [x] Revisar itens do menu
 - [x] Adicionar galeria de fotos dos serviços (antes/depois)
+
+## Últimas Correções Finais
+- [x] Excluir item "Blog" do menu
+- [x] Corrigir FAQ - título e perguntas em branco
+- [x] Hero: "Película" em cor laranja
+- [x] Ajustar espaçamento telefone/email no topo
+- [x] Incluir logo ABC Film com tamanho proporcional
+- [x] Equalizar logo para fundo escuro

@@ -60,12 +60,7 @@ export default function Header({ onOpenContact, appLogo }: HeaderProps) {
               >
                 Galeria
               </button>
-              <button
-                onClick={() => scrollToSection('blog')}
-                className="text-white hover:text-accent-orange transition-colors font-medium"
-              >
-                Blog
-              </button>
+
               <Button
                 onClick={onOpenContact}
                 className="bg-accent-orange hover:bg-accent-orange/90 text-white"
@@ -112,12 +107,7 @@ export default function Header({ onOpenContact, appLogo }: HeaderProps) {
                 >
                   Galeria
                 </button>
-                <button
-                  onClick={() => scrollToSection('blog')}
-                  className="text-left text-white hover:text-accent-orange transition-colors font-medium py-2"
-                >
-                  Blog
-                </button>
+
                 <Button
                   onClick={onOpenContact}
                   className="bg-accent-orange hover:bg-accent-orange/90 text-white w-full"
@@ -132,9 +122,9 @@ export default function Header({ onOpenContact, appLogo }: HeaderProps) {
       </header>
 
       {/* Top bar with contact info */}
-      <div className="hidden lg:block fixed top-0 left-0 right-0 z-50 bg-primary-dark/50 text-white py-2 border-b border-white/5">
+      <div className="hidden lg:block fixed top-0 left-0 right-0 z-40 bg-primary-dark/50 text-white py-3 border-b border-white/5">
         <div className="container mx-auto px-4">
-          <div className="flex items-center justify-end space-x-6 text-sm">
+          <div className="flex items-center justify-end space-x-8 text-xs">
             <a href="tel:+5511978868473" className="flex items-center hover:text-accent-orange transition-colors">
               <Phone className="w-4 h-4 mr-2" />
               (11) 97886-8473

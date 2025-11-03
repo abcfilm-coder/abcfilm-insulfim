@@ -43,7 +43,7 @@ export default function FAQSection() {
   ];
 
   return (
-    <section id="faq" className="py-20 bg-gradient-to-b from-white to-gray-50">
+    <section id="faq" className="py-20 bg-primary-dark">
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto">
           {/* Header */}
@@ -54,10 +54,10 @@ export default function FAQSection() {
               </div>
             </div>
             <span className="section-subtitle text-accent-orange">FAQ</span>
-            <h2 className="section-title text-primary-dark mt-4 mb-6">
+            <h2 className="section-title text-white mt-4 mb-6">
               Perguntas Frequentes
             </h2>
-            <p className="text-lg text-gray-600">
+            <p className="text-lg text-gray-300">
               Tire suas dúvidas sobre nossas películas e serviços
             </p>
           </div>
@@ -68,14 +68,14 @@ export default function FAQSection() {
               <AccordionItem
                 key={index}
                 value={`item-${index}`}
-                className="bg-white rounded-2xl border-2 border-gray-100 px-6 hover:border-accent-orange/30 transition-colors"
+                className="bg-primary-dark/50 rounded-2xl border-2 border-white/10 px-6 hover:border-accent-orange/50 transition-colors"
               >
                 <AccordionTrigger className="text-left hover:no-underline py-6">
-                  <span className="text-lg font-bold text-primary-dark pr-4">
+                  <span className="text-lg font-bold text-white pr-4">
                     {faq.question}
                   </span>
                 </AccordionTrigger>
-                <AccordionContent className="text-gray-600 pb-6 leading-relaxed">
+                <AccordionContent className="text-gray-300 pb-6 leading-relaxed">
                   {faq.answer}
                 </AccordionContent>
               </AccordionItem>
@@ -83,11 +83,11 @@ export default function FAQSection() {
           </Accordion>
 
           {/* CTA */}
-          <div className="text-center mt-12 p-8 bg-gradient-to-r from-blue-50 to-orange-50 rounded-2xl">
-            <p className="text-lg text-gray-700 mb-4">
+          <div className="text-center mt-12 p-8 bg-gradient-to-r from-primary-dark/50 to-accent-orange/10 rounded-2xl border border-white/10">
+            <p className="text-lg text-gray-300 mb-4">
               Não encontrou a resposta que procurava?
             </p>
-            <p className="text-gray-600">
+            <p className="text-gray-300">
               Entre em contato conosco pelo telefone{' '}
               <a href="tel:+5511978868473" className="text-accent-orange font-bold hover:underline">
                 (11) 97886-8473
