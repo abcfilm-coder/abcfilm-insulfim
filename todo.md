@@ -71,3 +71,8 @@
 - [x] Botão WhatsApp com ícone oficial
 - [x] Alternar cores entre seções (azul escuro e preto)
 - [x] Remover Blog do menu do footer
+
+## Galeria de Vídeos
+- [x] Criar seção de galeria de vídeos (YouTube/Instagram Reels)
+- [x] Integrar vídeos com modal/lightbox
+- [ ] Exportar arquivos HTML/CSS/imagens para hospedagem

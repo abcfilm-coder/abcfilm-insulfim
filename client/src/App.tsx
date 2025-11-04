@@ -15,6 +15,7 @@ import GallerySection from './components/sections/GallerySection';
 import TestimonialsSection from './components/sections/TestimonialsSection';
 import FAQSection from './components/sections/FAQSection';
 import MapSection from './components/sections/MapSection';
+import VideosSection from './components/sections/VideosSection';
 
 function App() {
   const [isContactModalOpen, setIsContactModalOpen] = useState(false);
@@ -41,6 +42,7 @@ function App() {
             <TestimonialsSection />
             <FAQSection />
             <GallerySection onOpenContact={openContactModal} />
+            <VideosSection />
             <MapSection />
           </main>
 
