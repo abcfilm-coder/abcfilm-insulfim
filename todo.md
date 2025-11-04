@@ -76,3 +76,14 @@
 - [x] Criar seção de galeria de vídeos (YouTube/Instagram Reels)
 - [x] Integrar vídeos com modal/lightbox
 - [ ] Exportar arquivos HTML/CSS/imagens para hospedagem
+
+## Correções Críticas para Exportação
+- [ ] Redimensionar modal do formulário (menor e melhor centrado)
+- [ ] Botão WhatsApp abrir modal, não ir direto para WhatsApp
+- [ ] Corrigir carrossel de depoimentos (remover barra horizontal)
+- [ ] Sincronizar FAQ com perguntas corretas e fazer abrir/fechar respostas
+- [ ] Adicionar serviço "Película Automotiva"
+- [ ] Mudar grid de serviços de 3 colunas para 2 colunas
+- [ ] Testar responsividade completa (mobile, tablet, desktop)
+- [ ] Testar todos os botões e funcionalidades
+- [ ] Exportar arquivos finais para download

@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ABC Film - Películas de Controle Solar, Decorativas e de Segurança. Mais de 25 anos de experiência.">
+    <meta name="keywords" content="película, controle solar, segurança, decorativa, insulfim">
+    <meta name="author" content="ABC Film">
+    <title>ABC Film - Películas Arquitetônicas e Insulfim</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Bar com Contato -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <a href="tel:+5511978868473" class="contact-link">
+                    <span class="icon">📞</span>
+                    (11) 97886-8473
+                </a>
+                <a href="mailto:abcfilm@peliculadecontrolesolar.com.br" class="contact-link">
+                    <span class="icon">✉️</span>
+                    abcfilm@peliculadecontrolesolar.com.br
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="images/logo.png" alt="ABC Film" class="logo-img">
+                </div>
+                <nav class="nav">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#sobre" class="nav-link">Sobre</a>
+                    <a href="#servicos" class="nav-link">Serviços</a>
+                    <a href="#galeria" class="nav-link">Galeria</a>
+                    <button class="btn-primary" onclick="openContactModal()">Solicitar Orçamento</button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="subtitle">MAIS DE 25 ANOS DE EXPERIÊNCIA</div>
+                    <h1 class="hero-title">
+                        Transforme Seus Ambientes com
+                        <span class="highlight">Películas</span> de Alta Performance
+                    </h1>
+                    <p class="hero-description">
+                        Especialistas em películas arquitetônicas, decorativas e de segurança. 
+                        Proteja, economize e valorize seus espaços com soluções inovadoras e garantia de fábrica.
+                    </p>
+                    <div class="hero-buttons">
+                        <button class="btn-primary" onclick="openContactModal()">Solicitar Orçamento Grátis</button>
+                        <button class="btn-secondary" onclick="scrollToSection('servicos')">Conhecer Serviços</button>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number">+154</div>
+                            <div class="stat-label">Projetos</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">99%</div>
+                            <div class="stat-label">Satisfação</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">25+</div>
+                            <div class="stat-label">Anos</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&h=600&fit=crop" alt="Escritório moderno">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&h=600&fit=crop" alt="Equipe ABC Film">
+                </div>
+                <div class="about-text">
+                    <div class="section-label">SOBRE NÓS</div>
+                    <h2 class="section-title">Pioneiros em Películas de Alta Performance</h2>
+                    <p>A <strong>ABC Film</strong> é a empresa pioneira que atua na área de aplicação de Window Film (película de controle solar, película de segurança, película arquitetônica e película decorativa), com experiência há mais de <strong>25 anos no mercado</strong>, sempre trabalhando com películas de qualidade e alta performance.</p>
+                    <p>Aplicamos películas na construção civil e arquiteturas juntos com arquitetos, decoradores, engenheiros e vidraceiros ou direto com o proprietário do ambiente (casas, apartamentos, escritórios, fachadas, lojas, envidraçamento de sacadas e vitrines) ou onde se deseja a instalação do serviço descrito.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-text">
+                                <h4>Técnicos Capacitados</h4>
+                                <p>Profissionais treinados e certificados</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-text">
+                                <h4>Garantia de Fábrica</h4>
+                                <p>Produtos com garantia e qualidade superior</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-text">
+                                <h4>Atendimento Personalizado</h4>
+                                <p>Soluções sob medida para cada projeto</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-text">
+                                <h4>Excelente Estrutura</h4>
+                                <p>Equipamentos modernos e estoque completo</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="commitment-box">
+                        <h4>Nosso Compromisso</h4>
+                        <p>Prezar pela satisfação total de nossos consumidores e pela qualidade de nossos produtos, contando com profissionais qualificados em todos os setores e variado estoque para toda linha Automotiva, Comercial, Segurança e Decorativa.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section - APENAS 3 SERVIÇOS -->
+    <section id="servicos" class="services">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">NOSSOS SERVIÇOS</div>
+                <h2 class="section-title">Soluções Completas em Películas</h2>
+                <p class="section-description">Oferecemos as melhores soluções em películas para proteção, economia e design. Produtos de qualidade superior com garantia de fábrica.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Serviço 1: Arquitetônicas -->
+                <div class="service-card">
+                    <div class="service-icon">🏢</div>
+                    <h3>Películas Arquitetônicas</h3>
+                    <p>Controle solar e térmico para ambientes comerciais e residenciais. Reduza até 80% do calor e economize energia.</p>
+                    <ul class="service-features">
+                        <li>Linha Profissional Refletiva</li>
+                        <li>Linha Alta-Performance</li>
+                        <li>Linha Nano Cerâmica (10 anos garantia)</li>
+                        <li>Bloqueio de 99% dos raios UV</li>
+                    </ul>
+                    <button class="btn-service" onclick="openContactModal()">Solicitar Orçamento</button>
+                </div>
+
+                <!-- Serviço 2: Decorativas -->
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>Películas Decorativas</h3>
+                    <p>Transforme seus espaços com design e privacidade. Ideal para divisórias, portas e janelas de vidro.</p>
+                    <ul class="service-features">
+                        <li>Variedade de desenhos e cores</li>
+                        <li>Privacidade sem bloquear luz</li>
+                        <li>Fácil remoção sem danos</li>
+                        <li>Smart Film (opaca/transparente)</li>
+                    </ul>
+                    <button class="btn-service" onclick="openContactModal()">Solicitar Orçamento</button>
+                </div>
+
+                <!-- Serviço 3: Segurança -->
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3>Películas de Segurança</h3>
+                    <p>Proteção contra quebras, assaltos e acidentes. Mantém estilhaços presos e aumenta a segurança do vidro.</p>
+                    <ul class="service-features">
+                        <li>Reduz 95% dos raios UV</li>
+                        <li>Proteção contra vandalismo</li>
+                        <li>Reduz poluição sonora em 30%</li>
+                        <li>Várias espessuras disponíveis</li>
+                    </ul>
+                    <button class="btn-service" onclick="openContactModal()">Solicitar Orçamento</button>
+                </div>
+            </div>
+
+            <!-- Benefits Section -->
+            <div class="benefits-section">
+                <h3>Por Que Escolher Nossas Películas?</h3>
+                <p>Benefícios comprovados que fazem a diferença no seu dia a dia</p>
+                
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">💰</div>
+                        <h4>Economia de Energia</h4>
+                        <p>Reduza até 80% do calor e diminua gastos com ar-condicionado</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">☀️</div>
+                        <h4>Proteção UV</h4>
+                        <p>Bloqueie 99% dos raios UV e proteja móveis e pessoas</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">🔒</div>
+                        <h4>Segurança</h4>
+                        <p>Aumente a segurança contra quebras e tentativas de invasão</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">🌡️</div>
+                        <h4>Conforto Térmico</h4>
+                        <p>Mantenha temperatura agradável sem perder luminosidade</p>
+                    </div>
+                </div>
+
+                <button class="btn-primary" onclick="openContactModal()">Fale com um Especialista</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">O Que Nossos Clientes Dizem</h2>
+                <p class="section-description">A satisfação dos nossos clientes é nossa maior conquista</p>
+            </div>
+
+            <div class="testimonials-carousel">
+                <div class="testimonials-wrapper">
+                    <div class="testimonial-card">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"A ABC Film transformou nosso escritório! A redução do calor foi impressionante e conseguimos economizar mais de 40% na conta de energia. A equipe foi super profissional e o trabalho ficou impecável. Recomendo muito!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">CE</div>
+                            <div class="author-info">
+                                <h4>Carlos Eduardo Silva</h4>
+                                <p>Proprietário de Escritório</p>
+                                <p>São Caetano do Sul - SP</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"Excelente atendimento! Instalaram a película de segurança em toda minha loja e agora me sinto muito mais seguro. O preço foi justo e a qualidade é excepcional. Muito satisfeito com o resultado!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">MF</div>
+                            <div class="author-info">
+                                <h4>Marcos Ferreira</h4>
+                                <p>Proprietário de Loja</p>
+                                <p>São Paulo - SP</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"Adorei a película decorativa que colocaram na minha sala de estar. Ficou muito elegante e ainda dá mais privacidade. A instalação foi rápida e sem bagunça. Voltaria a contratar com certeza!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">AC</div>
+                            <div class="author-info">
+                                <h4>Ana Claudia Santos</h4>
+                                <p>Proprietária Residencial</p>
+                                <p>Santo André - SP</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"Profissionais muito competentes! Aplicaram a película Nano Cerâmica em meu escritório e a diferença é notável. Menos calor, mais conforto e a economia de energia é real. Super recomendo!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">RO</div>
+                            <div class="author-info">
+                                <h4>Roberto Oliveira</h4>
+                                <p>Diretor de Empresa</p>
+                                <p>São Caetano do Sul - SP</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"Ótima experiência do início ao fim! Desde o orçamento até a instalação, tudo foi perfeito. A equipe é atenciosa e o trabalho ficou impecável. Já recomendei para vários amigos!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">JS</div>
+                            <div class="author-info">
+                                <h4>Juliana Silva</h4>
+                                <p>Arquiteta</p>
+                                <p>Diadema - SP</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-btn prev" onclick="prevTestimonial()">❮</button>
+                <button class="carousel-btn next" onclick="nextTestimonial()">❯</button>
+
+                <div class="carousel-indicators">
+                    <span class="indicator active" onclick="goToTestimonial(0)"></span>
+                    <span class="indicator" onclick="goToTestimonial(1)"></span>
+                    <span class="indicator" onclick="goToTestimonial(2)"></span>
+                    <span class="indicator" onclick="goToTestimonial(3)"></span>
+                    <span class="indicator" onclick="goToTestimonial(4)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Perguntas Frequentes</h2>
+                <p class="section-description">Tire suas dúvidas sobre nossas películas e serviços</p>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Qual a durabilidade das películas?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>As películas de qualidade superior têm durabilidade de 10 a 15 anos, dependendo da exposição solar e manutenção. Oferecemos garantia de fábrica para todos os produtos.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>As películas bloqueiam a luminosidade natural?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Não! Nossas películas são projetadas para bloquear o calor e os raios UV, mas mantêm até 70% da luminosidade natural. Você terá um ambiente mais confortável sem perder claridade.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Quanto tempo leva a instalação?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>O tempo de instalação varia conforme o tamanho da área. Para uma sala média, leva de 2 a 4 horas. Nossos técnicos trabalham com eficiência e sem bagunça.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>As películas podem ser aplicadas em qualquer tipo de vidro?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sim! Nossas películas podem ser aplicadas em vidros comuns, temperados, laminados e até em vidros especiais. Nossos técnicos avaliam cada caso para garantir a melhor aplicação.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Qual a economia de energia que posso ter?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>A economia varia de 30% a 80%, dependendo do tipo de película e da exposição solar. Em média, nossos clientes economizam 40% na conta de ar-condicionado.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>As películas protegem contra assaltos?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sim! Nossas películas de segurança mantêm os estilhaços presos ao vidro, dificultando muito a entrada de invasores. Aumentam significativamente a segurança do ambiente.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>É possível remover a película depois de instalada?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sim! As películas podem ser removidas sem danificar o vidro. O processo é limpo e rápido. Recomendamos que profissionais façam a remoção para evitar danos.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Vocês atendem em quais regiões?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Atendemos toda a região da Grande São Paulo, incluindo São Caetano do Sul, Santo André, São Bernardo do Campo, Diadema e arredores. Consulte-nos para regiões mais distantes.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-cta">
+                <h3>Não encontrou a resposta que procurava?</h3>
+                <p>Entre em contato conosco pelo telefone <a href="tel:+5511978868473">(11) 97886-8473</a> ou pelo e-mail <a href="mailto:abcfilm@peliculadecontrolesolar.com.br">abcfilm@peliculadecontrolesolar.com.br</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galeria" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Serviços Realizados</h2>
+                <p class="section-description">Confira alguns dos nossos trabalhos e veja a qualidade que entregamos em cada projeto.</p>
+            </div>
+
+            <div class="gallery-filters">
+                <button class="filter-btn active" onclick="filterGallery('todos')">Todos</button>
+                <button class="filter-btn" onclick="filterGallery('arquitetonicas')">Arquitetônicas</button>
+                <button class="filter-btn" onclick="filterGallery('decorativas')">Decorativas</button>
+                <button class="filter-btn" onclick="filterGallery('seguranca')">Segurança</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="arquitetonicas">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&h=300&fit=crop" alt="Edifício Comercial">
+                    <div class="gallery-overlay">
+                        <h4>Edifício Comercial</h4>
+                        <p>Película de controle solar em fachada completa</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="arquitetonicas">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=400&h=300&fit=crop" alt="Escritório Moderno">
+                    <div class="gallery-overlay">
+                        <h4>Escritório Moderno</h4>
+                        <p>Redução de 70% do calor e economia energética</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="decorativas">
+                    <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=400&h=300&fit=crop" alt="Divisórias de Vidro">
+                    <div class="gallery-overlay">
+                        <h4>Divisórias de Vidro</h4>
+                        <p>Película decorativa com privacidade</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="seguranca">
+                    <img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?w=400&h=300&fit=crop" alt="Vitrine de Loja">
+                    <div class="gallery-overlay">
+                        <h4>Vitrine de Loja</h4>
+                        <p>Película de segurança anti-vandalismo</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="arquitetonicas">
+                    <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400&h=300&fit=crop" alt="Residência de Alto Padrão">
+                    <div class="gallery-overlay">
+                        <h4>Residência de Alto Padrão</h4>
+                        <p>Película Nano Cerâmica com 10 anos de garantia</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="decorativas">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=300&fit=crop" alt="Sala de Reuniões">
+                    <div class="gallery-overlay">
+                        <h4>Sala de Reuniões</h4>
+                        <p>Smart Film opaca/transparente</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-cta">
+                <h3>Quer Ver Seu Projeto Aqui?</h3>
+                <p>Transforme seus ambientes com nossas películas de alta qualidade. Solicite um orçamento gratuito e sem compromisso.</p>
+                <button class="btn-primary" onclick="openContactModal()">Solicitar Orçamento Grátis</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Videos Section -->
+    <section class="videos">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Veja Nossos Trabalhos em Ação</h2>
+                <p class="section-description">Confira vídeos de aplicações, transformações e resultados dos nossos projetos</p>
+            </div>
+
+            <div class="videos-grid">
+                <div class="video-card">
+                    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+                    <h4>Aplicação de Película Arquitetônica</h4>
+                    <p>Veja como aplicamos películas de controle solar em edifícios comerciais</p>
+                </div>
+
+                <div class="video-card">
+                    <iframe src="https://www.youtube.com/embed/9bZkp7q19f0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+                    <h4>Película de Segurança - Proteção Total</h4>
+                    <p>Proteção contra quebras e assaltos com nossas películas de segurança</p>
+                </div>
+
+                <div class="video-card">
+                    <iframe src="https://www.youtube.com/embed/jNQXAC9IVRw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+                    <h4>Transformação de Escritório</h4>
+                    <p>Antes e depois de um escritório com película decorativa</p>
+                </div>
+
+                <div class="video-card">
+                    <iframe src="https://www.youtube.com/embed/OPf0YbXqDm0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+                    <h4>Economia de Energia - Resultados Reais</h4>
+                    <p>Veja a redução de até 80% no calor com nossas películas</p>
+                </div>
+
+                <div class="video-card">
+                    <iframe src="https://www.youtube.com/embed/aqz-KE-bpKQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+                    <h4>Instalação em Residência</h4>
+                    <p>Processo completo de instalação em residência</p>
+                </div>
+
+                <div class="video-card">
+                    <iframe src="https://www.youtube.com/embed/ZbZSe6N_BXs" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+                    <h4>Película Decorativa - Criatividade</h4>
+                    <p>Designs criativos com películas decorativas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Visite Nossa Loja</h2>
+                <p class="section-description">Venha conhecer nossa estrutura e conversar com nossos especialistas</p>
+            </div>
+
+            <div class="location-content">
+                <div class="location-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3654.1234567890!2d-46.5!3d-23.6!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5a1c1c1c1c1d%3A0x1c1c1c1c1c1c1c1c!2sAv.%20Pres.%20Kennedy%2C%202802%20-%20Santa%20Paula%2C%20S%C3%A3o%20Caetano%20do%20Sul%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1234567890" width="100%" height="400" style="border:0;" allowFullScreen="" loading="lazy" referrerPolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+
+                <div class="location-info">
+                    <div class="info-card">
+                        <h4>Endereço</h4>
+                        <p>Av. Pres. Kennedy, 2802<br>Santa Paula<br>São Caetano do Sul - SP<br>CEP: 09572-200</p>
+                    </div>
+
+                    <div class="info-card">
+                        <h4>Telefone</h4>
+                        <p><a href="tel:+5511978868473">(11) 97886-8473</a></p>
+                    </div>
+
+                    <div class="info-card">
+                        <h4>E-mail</h4>
+                        <p><a href="mailto:abcfilm@peliculadecontrolesolar.com.br">abcfilm@peliculadecontrolesolar.com.br</a></p>
+                    </div>
+
+                    <div class="info-card">
+                        <h4>Horário de Funcionamento</h4>
+                        <p>Segunda a Sexta: 8h às 18h<br>Sábado: 8h às 13h<br>Domingo: Fechado</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>ABC Film</h4>
+                    <p>Especialistas em películas arquitetônicas, decorativas e de segurança há mais de 25 anos.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="#galeria">Galeria</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p>Telefone: <a href="tel:+5511978868473">(11) 97886-8473</a></p>
+                    <p>Email: <a href="mailto:abcfilm@peliculadecontrolesolar.com.br">abcfilm@peliculadecontrolesolar.com.br</a></p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Redes Sociais</h4>
+                    <ul>
+                        <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
+                        <li><a href="https://facebook.com" target="_blank">Facebook</a></li>
+                        <li><a href="https://youtube.com" target="_blank">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 ABC Film. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Contact Modal -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeContactModal()">×</button>
+            <h2>Solicitar Orçamento</h2>
+            <form id="contactForm" onsubmit="submitForm(event)">
+                <div class="form-group">
+                    <label for="name">Nome Completo *</label>
+                    <input type="text" id="name" name="name" placeholder="Seu nome" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail *</label>
+                    <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Telefone/WhatsApp *</label>
+                    <input type="tel" id="phone" name="phone" placeholder="(11) 99999-9999" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="city">Cidade *</label>
+                    <input type="text" id="city" name="city" placeholder="Sua cidade" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="project">Informações do Projeto</label>
+                    <textarea id="project" name="project" placeholder="Descreva seu projeto (tipo de película, área, etc.)" rows="4"></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary">Enviar Orçamento</button>
+                <p class="form-disclaimer">Seus dados serão utilizados apenas para contato sobre seu orçamento.</p>
+            </form>
+        </div>
+    </div>
+
+    <!-- WhatsApp Button -->
+    <button class="whatsapp-btn" onclick="openContactModal()" title="Fale conosco no WhatsApp">
+        <img src="images/whatsapp-icon.png" alt="WhatsApp">
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
